@@ -1,0 +1,92 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.Data.SqlClient;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+
+namespace BaankSystem
+{
+    public partial class Employee : Form
+    {
+        public Employee()
+        {
+            InitializeComponent();
+        }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+
+            SqlConnection con = new SqlConnection(@"Data Source=localhost\sqlexpress; Initial Catalog = BankDB; Integrated Security = True; Encrypt = False");
+            con.Open();
+            SqlCommand cnn = new SqlCommand("Insert into employees Values(@eID,@name,@position,@salary)", con);
+            cnn.Parameters.AddWithValue("@eID", int.Parse(textBox1.Text));
+            cnn.Parameters.AddWithValue("@name", textBox2.Text);
+            cnn.Parameters.AddWithValue("@position", textBox3.Text);
+            cnn.Parameters.AddWithValue("@salary", int.Parse(textBox4.Text));
+            cnn.ExecuteNonQuery();
+            con.Close();
+            MessageBox.Show("Record save Successfully!");
+        
+    }
+
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            SqlConnection con = new SqlConnection(@"Data Source=localhost\sqlexpress; Initial Catalog = BankDB; Integrated Security = True; Encrypt = False");
+            con.Open();
+            SqlCommand cnn = new SqlCommand("Select * from employees", con);
+            SqlDataAdapter da = new SqlDataAdapter(cnn);
+            DataTable table = new DataTable();
+            da.Fill(table);
+            dataGridView1.DataSource = table;
+        }
+
+        private void btnUpdate_Click(object sender, EventArgs e)
+        {
+
+            SqlConnection con = new SqlConnection(@"Data Source=localhost\sqlexpress; Initial Catalog = BankDB; Integrated Security = True; Encrypt = False");
+            con.Open();
+            SqlCommand cnn = new SqlCommand("update employees set name=@name,position=@position,salary=@salary where eid=@eid", con);
+            cnn.Parameters.AddWithValue("@eID", int.Parse(textBox1.Text));
+            cnn.Parameters.AddWithValue("@name", textBox2.Text);
+            cnn.Parameters.AddWithValue("@position", textBox3.Text);
+            cnn.Parameters.AddWithValue("@salary", int.Parse(textBox4.Text));
+            cnn.ExecuteNonQuery();
+            con.Close();
+            MessageBox.Show("Record Updated Successfully!");
+        }
+
+        private void btnDelete_Click(object sender, EventArgs e)
+        {
+
+            SqlConnection con = new SqlConnection(@"Data Source=localhost\sqlexpress; Initial Catalog = BankDB; Integrated Security = True; Encrypt = False");
+            con.Open();
+            SqlCommand cnn = new SqlCommand("delete employees where eid=@eid", con);
+            cnn.Parameters.AddWithValue("@eID", int.Parse(textBox1.Text));
+            cnn.ExecuteNonQuery();
+            con.Close();
+            MessageBox.Show("Record Deleted Successfully!");
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Employee_Load(object sender, EventArgs e)
+        {
+            SqlConnection con = new SqlConnection(@"Data Source=localhost\sqlexpress; Initial Catalog = BankDB; Integrated Security = True; Encrypt = False");
+            con.Open();
+            SqlCommand cnn = new SqlCommand("Select * from employees", con);
+            SqlDataAdapter da = new SqlDataAdapter(cnn);
+            DataTable table = new DataTable();
+            da.Fill(table);
+            dataGridView1.DataSource = table;
+        }
+    }
+}

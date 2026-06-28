@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UMER\\Desktop\\BaankSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|c:\\users\\umer\\desktop\\baanksystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|C:\\Users\\UMER\\Desktop\\BaankSystem\\loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11A5E37E-CAE5-413E-9A0A-14941B32100E}|BaankSystem.csproj|solutionrelative:loans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Employee.cs [Design]",
+              "RelativeToolTip": "Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:00:48.493Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T08:46:51.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T17:45:05.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:15:19.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Account.cs",
+              "RelativeDocumentMoniker": "Account.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Account.cs",
+              "RelativeToolTip": "Account.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwGMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:42:45.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Main.cs [Design]",
+              "RelativeToolTip": "Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T18:56:07.712Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LOANS.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\LOANS.cs",
+              "RelativeDocumentMoniker": "LOANS.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\LOANS.cs [Design]",
+              "RelativeToolTip": "LOANS.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T18:56:47.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Account.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Account.cs",
+              "RelativeDocumentMoniker": "Account.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Account.cs [Design]",
+              "RelativeToolTip": "Account.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:26:45.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Customer.cs [Design]",
+              "RelativeToolTip": "Customer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T19:51:45.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:33:22.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Main.cs",
+              "RelativeDocumentMoniker": "Main.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Main.cs",
+              "RelativeToolTip": "Main.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwDIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:22:29.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T05:09:26.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Dashboard.cs",
+              "RelativeToolTip": "Dashboard.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T15:15:58.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAnwDUAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T13:25:38.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Transaction.cs",
+              "RelativeDocumentMoniker": "Transaction.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Transaction.cs",
+              "RelativeToolTip": "Transaction.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwFIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T10:55:21.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Transaction.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Transaction.cs",
+              "RelativeDocumentMoniker": "Transaction.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\Transaction.cs [Design]",
+              "RelativeToolTip": "Transaction.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T06:19:31.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LOANS.cs",
+              "DocumentMoniker": "C:\\Users\\UMER\\Desktop\\BaankSystem\\LOANS.cs",
+              "RelativeDocumentMoniker": "LOANS.cs",
+              "ToolTip": "C:\\Users\\UMER\\Desktop\\BaankSystem\\LOANS.cs",
+              "RelativeToolTip": "LOANS.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAMwEEAAADHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T19:09:56.436Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
